@@ -1,0 +1,10 @@
+{
+  "description": "Engage in an interactive cultural game to complete a traditional Kerala pookalam by discovering and placing missing flowers, celebrating Onam in a fun way.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
